@@ -1,8 +1,13 @@
-I am a software developer and consultant with many decades of experience around publishing and printing software, as there is: Adobe Creative Cloud, Postscript, browsers, HTML,... My audience are * other software developers (e.g. I deliver training or developer support) * designers and creatives using this software who need to optimize their day-to-day interactions with the softwares * mid-size and large companies using this software in various workflows (catalogs, newspapers, packaging, pharmaceutical, marketing,...) My audience are not the same as my customers - e.g. a designer might want my tool, but someone higher up the food chain needs to approve the purchase, or the support contract.
+I am a software developer and consultant with many decades of experience around publishing and printing software, as there is: Adobe Creative Cloud, Postscript, browsers, HTML,... My audience are 
+* other software developers (e.g. I deliver training or developer support) 
+* designers and creatives using this software who need to optimize their day-to-day interactions with the softwares 
+* mid-size and large companies using this software in various workflows (catalogs, newspapers, packaging, pharmaceutical, marketing,...) 
+
+My audience are not the same as my customers - e.g. a designer might want my tool, but someone higher up the food chain needs to approve the purchase, or the support contract.
 
 Suggest me a questionnaire to better understand my potential customers.
 
-
+--
 
 Here's a comprehensive questionnaire to help you understand your potential customers across the publishing and printing software ecosystem:
 
