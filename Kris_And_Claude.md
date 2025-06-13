@@ -2,6 +2,7 @@ I am a software developer and consultant with many decades of experience around 
 * other software developers (e.g. I deliver training or developer support)
 * designers and creatives using this software who need to optimize their day-to-day interactions with the softwares
 * mid-size and large companies using this software in various workflows (catalogs, newspapers, packaging,  pharmaceutical, marketing,...)
+
 My audience are not the same as my customers - e.g. a designer might want my tool, but someone higher up the food chain needs to approve the purchase, or the support contract.
 
 One of my problems is that I often create solutions looking for a problem. Instead, I want to deeply understand my audience and my customers. How can I better understand these people? How can I reach out and what value proposals can I formulate? What offers that they cannot refuse can I create?
